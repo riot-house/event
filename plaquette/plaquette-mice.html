@@ -1,0 +1,139 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Riot House Event – Plaquette MICE</title>
+<style>
+@page{size:A4;margin:0}
+:root{--bg:#05080d;--card:#0e1722;--line:rgba(255,255,255,.12);--text:#e8eef5;--muted:#9aa9ba;--cyan:#2ee6d6;--pink:#ff3d9a;--yellow:#ffc933}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:var(--text);background:var(--bg);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:16mm 15mm;background:var(--bg)}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:"Inter Display",Inter,sans-serif;letter-spacing:-.02em}
+h2{font-size:26pt;line-height:1.05;margin-bottom:5mm}
+h3{font-size:13pt;margin-bottom:1.5mm}
+p,li{font-size:9.6pt;line-height:1.5;color:#cfd8e2}
+.kicker{font:600 8pt/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:4mm}
+.pink{color:var(--pink)}.yellow{color:var(--yellow)}.cyan{color:var(--cyan)}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.foot{position:absolute;left:15mm;right:15mm;bottom:9mm;display:flex;justify-content:space-between;font:500 7.5pt/1 ui-monospace,monospace;color:var(--muted);letter-spacing:.08em}
+/* couverture */
+.cover{padding:0}
+.cover .bg{position:absolute;inset:0}
+.cover .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,13,.55) 0%,rgba(5,8,13,.15) 35%,rgba(5,8,13,.75) 68%,#05080d 92%)}
+.cover .top{position:absolute;top:15mm;left:15mm;right:15mm;display:flex;justify-content:space-between;align-items:center}
+.cover .top img{width:42mm;height:auto}
+.tag{font:600 7.5pt/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(255,255,255,.4);padding:2.2mm 3.2mm;border-radius:99px}
+.cover .txt{position:absolute;left:15mm;right:15mm;bottom:52mm}
+.cover h1{font-size:40pt;line-height:1;margin-bottom:5mm}
+.cover .lead{font-size:12pt;max-width:150mm;color:#e8eef5}
+.stats{position:absolute;left:15mm;right:15mm;bottom:18mm;display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
+.stat{border-top:2px solid var(--cyan);padding-top:2.5mm}
+.stat b{display:block;font:700 19pt/1.1 "Inter Display",Inter;color:#fff}
+.stat span{font-size:8pt;color:var(--muted)}
+.stat:nth-child(2){border-color:var(--pink)}.stat:nth-child(3){border-color:var(--yellow)}
+/* espaces */
+.space{display:grid;grid-template-columns:78mm 1fr;gap:6mm;margin-bottom:6mm;align-items:stretch}
+.space .ph{height:56mm;border-radius:4mm;overflow:hidden}
+.space .meta{font:600 8pt/1.4 ui-monospace,monospace;color:var(--cyan);margin-bottom:2mm}
+.space ul{list-style:none;margin-top:2mm}.space li{padding-left:4mm;position:relative}
+.space li::before{content:"";position:absolute;left:0;top:2.3mm;width:1.6mm;height:1.6mm;border-radius:50%;background:var(--pink)}
+.access{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;border:1px solid var(--line);border-radius:4mm;padding:4mm;margin-top:2mm}
+.access b{display:block;font:700 12pt/1.2 "Inter Display";color:#fff}.access span{font-size:8pt;color:var(--muted)}
+/* formats */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.fmt{background:var(--card);border:1px solid var(--line);border-radius:4mm;overflow:hidden}
+.fmt .ph{height:50mm}.fmt .in{padding:4mm 4.5mm 4.5mm}
+.fmt h3 small{display:block;font:600 7.5pt/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--pink);margin-bottom:1.5mm}
+.band{margin-top:5mm;border-radius:4mm;padding:5mm;background:linear-gradient(120deg,rgba(46,230,214,.16),rgba(255,61,154,.16));border:1px solid var(--line)}
+.band h3{margin-bottom:1mm}
+/* tarifs */
+table{width:100%;border-collapse:collapse;margin-bottom:4mm}
+th,td{text-align:left;padding:2.6mm 3mm;border-bottom:1px solid var(--line);font-size:9.6pt}
+th{font:600 7.5pt/1 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+td:not(:first-child),th:not(:first-child){text-align:right;white-space:nowrap}
+td b{color:#fff}td small{display:block;color:var(--muted);font-size:8pt}
+.price{font:700 11pt/1 "Inter Display";color:#fff}
+.note{font-size:8pt;color:var(--muted)}
+.contact{position:absolute;left:15mm;right:15mm;bottom:20mm;border-radius:5mm;padding:7mm;background:var(--card);border:1px solid rgba(46,230,214,.35);box-shadow:0 0 40px rgba(46,230,214,.12);display:grid;grid-template-columns:1.2fr 1fr;gap:6mm;align-items:center}
+.contact h2{font-size:20pt;margin-bottom:2mm}
+.contact .c p{font-size:10.5pt;line-height:1.7;color:#fff}.contact .c p span{color:var(--muted);font-size:8.5pt;display:inline-block;width:20mm}
+</style></head><body>
+
+<section class="page cover">
+  <div class="bg"><img src="img/soiree-studio-a-dancefloor.jpg" alt=""></div>
+  <div class="top"><img src="../assets/logo-riot-house.png" alt="Riot House"><span class="tag">Plaquette MICE</span></div>
+  <div class="txt">
+    <p class="kicker">Lieu événementiel · Clermont-Ferrand</p>
+    <h1>Vos événements d'entreprise<br>dans de <span class="cyan">vrais studios</span><br>de tournage.</h1>
+    <p class="lead">Séminaires, soirées, lancements de produit, team building : deux studios modulables, une terrasse verte et un parvis, à 15 minutes du centre de Clermont-Ferrand.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>450 m²</b><span>deux studios modulables</span></div>
+    <div class="stat"><b>10 à 100</b><span>personnes, en privatif</span></div>
+    <div class="stat"><b>6 m</b><span>sous plafond, studio A</span></div>
+    <div class="stat"><b>15 min</b><span>de Clermont-Ferrand</span></div>
+  </div>
+</section>
+
+<section class="page">
+  <p class="kicker">Le lieu</p>
+  <h2>Trois espaces, <span class="pink">un seul site privatisé</span></h2>
+  <div class="space"><div class="ph"><img src="img/studio-a-plateau-photo-video.jpg" alt=""></div>
+    <div><p class="meta">STUDIO A · 300 m² · 6 m de haut</p><h3>Le grand volume</h3>
+    <p>Plénière, keynote, lancement de produit, dîner assis, concert ou dancefloor.</p>
+    <ul><li>Cyclorama blanc de 120 m²</li><li>Hauteur sous plafond de 6 m</li><li>Technicien lumière et son inclus en soirée</li></ul></div></div>
+  <div class="space"><div class="ph"><img src="img/studio-b-noir-evenement.jpg" alt=""></div>
+    <div><p class="meta">STUDIO B · 150 m² · entièrement noir</p><h3>L'espace intimiste</h3>
+    <p>Cocktail, after-work, atelier, comité de direction ou plateau interview.</p>
+    <ul><li>Salle de réunion attenante</li><li>Ambiance lumineuse aux couleurs de votre marque</li><li>Cuisine équipée à disposition</li></ul></div></div>
+  <div class="space"><div class="ph"><img src="img/soiree-terrasse-nuit.jpg" alt=""></div>
+    <div><p class="meta">EXTÉRIEUR · terrasse verte et parvis</p><h3>L'air libre</h3>
+    <p>Cocktail en plein air, barbecue, concert acoustique, team building, plateau extérieur.</p>
+    <ul><li>Bar container et fresque</li><li>Pelouse et parvis éclairés le soir</li><li>Combinable avec un ou deux studios</li></ul></div></div>
+  <p class="kicker" style="margin-top:2mm">Accès · 23 rue de la Tannerie, 63119 Châteaugay</p>
+  <div class="access">
+    <div><b>15 min</b><span>centre de Clermont-Ferrand</span></div>
+    <div><b>20 min</b><span>gare et aéroport Clermont-Auvergne</span></div>
+    <div><b>A71 · A89</b><span>Lyon 2 h · Paris 4 h · Vichy 45 min</span></div>
+    <div><b>10 min</b><span>Riom</span></div>
+  </div>
+  <div class="foot"><span>RIOT HOUSE EVENT</span><span>event.riothouse.fr</span></div>
+</section>
+
+<section class="page">
+  <p class="kicker">Formats MICE</p>
+  <h2>Ce qu'on organise <span class="yellow">chez nous</span></h2>
+  <div class="grid2">
+    <div class="fmt"><div class="ph"><img src="img/cuisine-equipee-espace-pause.jpg" alt=""></div><div class="in"><h3><small>Meetings</small>Séminaire et réunion</h3><p>Plénière dans le studio A, ateliers en sous-groupes, comité de direction dans la salle de réunion, pauses en terrasse.</p></div></div>
+    <div class="fmt"><div class="ph"><img src="img/making-of-tournage-equipe.jpg" alt=""></div><div class="in"><h3><small>Incentive</small>Team building et mise au vert</h3><p>Tourner un clip, une fausse pub ou une émission en équipe, encadré par nos techniciens. Une journée hors du bureau, dedans et dehors.</p></div></div>
+    <div class="fmt"><div class="ph"><img src="img/studio-a-cyclorama-blanc.jpg" alt=""></div><div class="in"><h3><small>Conférence</small>Lancement de produit et annonce</h3><p>Cyclorama blanc, plateau, captation multicaméra et diffusion en direct pour vos collaborateurs à distance.</p></div></div>
+    <div class="fmt"><div class="ph"><img src="img/soiree-studio-a-scene-dj.jpg" alt=""></div><div class="in"><h3><small>Event</small>Soirée d'entreprise</h3><p>Fête de fin d'année, soirée clients, anniversaire de l'entreprise : scène, DJ, bar, dancefloor, jusqu'à 2 h du matin.</p></div></div>
+  </div>
+  <div class="band"><h3>Le plus Riot House : <span class="cyan">joindre l'utile à l'agréable</span></h3>
+    <p>Nous sommes d'abord une société de production photo et vidéo. Profitez de votre événement pour repartir avec du contenu : photos d'organigramme, photocall avec photographe, aftermovie, plateau live. Vos prestataires sont les bienvenus (traiteur, DJ, groupe) et nous pouvons vous aider pour le traiteur.</p></div>
+  <div class="foot"><span>RIOT HOUSE EVENT</span><span>event.riothouse.fr</span></div>
+</section>
+
+<section class="page">
+  <p class="kicker">Tarifs HT</p>
+  <h2>Des prix <span class="cyan">clairs</span>, un devis sous 24 h</h2>
+  <table>
+    <tr><th>Formule</th><th>Studio B · 150 m²</th><th>Studio A · 300 m²</th></tr>
+    <tr><td><b>Demi-journée</b><small>9h-13h ou 14h-18h · ménage inclus</small></td><td class="price">390 €</td><td class="price">520 €</td></tr>
+    <tr><td><b>Journée</b><small>9h-18h · ménage inclus</small></td><td class="price">590 €</td><td class="price">790 €</td></tr>
+    <tr><td><b>Soirée</b><small>16h-minuit · ménage et technicien inclus</small></td><td class="price">850 €</td><td class="price">990 €</td></tr>
+  </table>
+  <table>
+    <tr><th>Options</th><th>Tarif HT</th></tr>
+    <tr><td><b>Espace extérieur</b><small>terrasse verte et parvis</small></td><td class="price">200 €</td></tr>
+    <tr><td><b>Forfait lumières</b><small>mise en lumière aux couleurs de votre événement</small></td><td class="price">250 € / espace</td></tr>
+    <tr><td><b>Prolongation de soirée</b><small>jusqu'à 2 h du matin maximum</small></td><td class="price">100 € / h</td></tr>
+    <tr><td><b>Photocall avec photographe</b><small>3 heures</small></td><td class="price">550 €</td></tr>
+    <tr><td><b>Traiteur, aftermovie, captation, plateau live</b><small>selon votre projet</small></td><td class="price">sur devis</td></tr>
+  </table>
+  <p class="note">Électricité comprise, cuisine équipée à disposition. Événements privés uniquement (salariés, partenaires, invités), sans billetterie ni accès public. Tarifs indicatifs, hors taxes ; le devis fait foi.</p>
+  <div class="contact">
+    <div><p class="kicker">Devis gratuit sous 24 h ouvrées</p><h2>Parlons de votre événement</h2><p>Estimez votre budget en ligne en une minute.</p></div>
+    <div class="c"><p><span>Téléphone</span>04 73 15 96 22</p><p><span>E-mail</span>contact@riothouse.fr</p><p><span>Site</span>event.riothouse.fr</p><p><span>Adresse</span>23 rue de la Tannerie<br><span></span>63119 Châteaugay</p></div>
+  </div>
+  <div class="foot"><span>RIOT HOUSE PRODUCTION</span><span>event.riothouse.fr</span></div>
+</section>
+</body></html>
