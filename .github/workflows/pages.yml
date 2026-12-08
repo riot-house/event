@@ -38,7 +38,7 @@ jobs:
       - name: Versionner CSS/JS (anti-cache)
         run: python3 scripts/bust_cache.py
       - name: Retirer les fichiers non publics
-        run: rm -rf scripts .github assets/og-source.html
+        run: rm -rf scripts .github assets/og-source.html documents/src
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
